@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="https://open.spotifycdn.com/cdn/images/favicon.0f31d2ea.ico" />
+  </head>
+  <body>
+    <div class="app-container">
+
+      <!-- ── SIDEBAR ── -->
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <nav>
+            <a class="nav-item active" href="#">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.5 3.247a1 1 0 0 0-1 0L4 7.577V20h4.5v-6a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6H20V7.577l-7.5-4.33zm-2-1.732a3 3 0 0 1 3 0l7.5 4.33A2 2 0 0 1 22 7.577V21a1 1 0 0 1-1 1H14a1 1 0 0 1-1-1v-6h-2v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7.577a2 2 0 0 1 1-1.732l7.5-4.33z"/></svg>
+              Home
+            </a>
+            <a class="nav-item" href="#">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10.533 1.279c-5.18 0-9.407 4.14-9.407 9.279s4.226 9.279 9.407 9.279c2.234 0 4.29-.77 5.907-2.058l4.353 4.353a1 1 0 1 0 1.414-1.414l-4.344-4.344a9.157 9.157 0 0 0 2.077-5.816c0-5.14-4.226-9.279-9.407-9.279zm-7.407 9.279c0-4.006 3.302-7.279 7.407-7.279s7.407 3.273 7.407 7.279-3.302 7.279-7.407 7.279-7.407-3.273-7.407-7.279z"/></svg>
+              Search
+            </a>
+          </nav>
+        </div>
+
+        <div class="sidebar-library">
+          <div class="library-header">
+            <span>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M3 22a1 1 0 0 1-1-1V3a1 1 0 0 1 2 0v18a1 1 0 0 1-1 1zM15.5 2.134A1 1 0 0 0 14 3v18a1 1 0 0 0 1.5.866l11-6.5a1 1 0 0 0 0-1.732l-11-6.5zM7 2.134A1 1 0 0 0 5.5 3v18a1 1 0 0 0 1.5.866l11-6.5a1 1 0 0 0 0-1.732l-11-6.5z"/></svg>
+              Your Library
+            </span>
+            <button title="Add playlist">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M15.25 8a.75.75 0 0 1-.75.75H8.75v5.75a.75.75 0 0 1-1.5 0V8.75H1.5a.75.75 0 0 1 0-1.5h5.75V1.5a.75.75 0 0 1 1.5 0v5.75h5.75a.75.75 0 0 1 .75.75z"/></svg>
+            </button>
+          </div>
+
+          <div class="library-list">
+            <div class="playlist-item">
+              <img src="https://picsum.photos/seed/p1/48" alt="Playlist" />
+              <div class="playlist-info">
+                <span>Chill Vibes</span>
+                <small>Playlist • You</small>
+              </div>
+            </div>
+            <div class="playlist-item">
+              <img src="https://picsum.photos/seed/p2/48" alt="Playlist" />
+              <div class="playlist-info">
+                <span>Late Night Drive</span>
+                <small>Playlist • You</small>
+              </div>
+            </div>
+            <div class="playlist-item">
+              <img src="https://picsum.photos/seed/p3/48" alt="Playlist" />
+              <div class="playlist-info">
+                <span>Top Hits 2024</span>
+                <small>Playlist • Spotify</small>
+              </div>
+            </div>
+            <div class="playlist-item">
+              <img src="https://picsum.photos/seed/p4/48" alt="Playlist" />
+              <div class="playlist-info">
+                <span>Focus Mode</span>
+                <small>Playlist • You</small>
+              </div>
+            </div>
+            <div class="playlist-item">
+              <img src="https://picsum.photos/seed/p5/48" alt="Playlist" />
+              <div class="playlist-info">
+                <span>Workout Beats</span>
+                <small>Playlist • You</small>
+              </div>
+            </div>
+            <div class="playlist-item">
+              <img src="https://picsum.photos/seed/p6/48" alt="Playlist" />
+              <div class="playlist-info">
+                <span>Acoustic Mornings</span>
+                <small>Playlist • You</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ── MAIN CONTENT ── -->
+      <main class="main-content">
+        <!-- Top Bar -->
+        <div class="topbar">
+          <div class="topbar-nav">
+            <button title="Back">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M11.03.47a.75.75 0 0 1 0 1.06L4.56 8l6.47 6.47a.75.75 0 1 1-1.06 1.06L2.44 8 9.97.47a.75.75 0 0 1 1.06 0z"/></svg>
+            </button>
+            <button title="Forward">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M4.97.47a.75.75 0 0 0 0 1.06L11.44 8l-6.47 6.47a.75.75 0 1 0 1.06 1.06L13.56 8 6.03.47a.75.75 0 0 0-1.06 0z"/></svg>
+            </button>
+          </div>
+          <div class="topbar-right">
+            <button>Log in</button>
+            <button class="profile-btn">Sign up</button>
+          </div>
+        </div>
+
+        <!-- Quick Picks -->
+        <div class="content-section">
+          <h2 class="greeting">Good evening 👋</h2>
+
+          <div class="quick-picks">
+            <div class="quick-pick-item">
+              <img src="https://picsum.photos/seed/q1/56" alt="Track" />
+              <span>Daily Mix 1</span>
+              <div class="play-overlay">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#000"><path d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z"/></svg>
+              </div>
+            </div>
+            <div class="quick-pick-item">
+              <img src="https://picsum.photos/seed/q2/56" alt="Track" />
+              <span>Chill Hits</span>
+              <div class="play-overlay">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#000"><path d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z"/></svg>
+              </div>
+            </div>
+            <div class="quick-pick-item">
+              <img src="https://picsum.photos/seed/q3/56" alt="Track" />
+              <span>Lofi Beats</span>
+              <div class="play-overlay">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#000"><path d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z"/></svg>
+              </div>
+            </div>
+            <div class="quick-pick-item">
+              <img src="https://picsum.photos/seed/q4/56" alt="Track" />
+              <span>Top 50 Global</span>
+              <div class="play-overlay">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#000"><path d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z"/></svg>
+              </div>
+            </div>
+            <div class="quick-pick-item">
+              <img src="https://picsum.photos/seed/q5/56" alt="Track" />
+              <span>Rap Caviar</span>
+              <div class="play-overlay">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#000"><path d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z"/></svg>
+              </div>
+            </div>
+            <div class="quick-pick-item">
+              <img src="https://picsum.photos/seed/q6/56" alt="Track" />
+              <span>Peaceful Piano</span>
+              <div class="play-overlay">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#000"><path d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Made For You -->
+          <h2>Made For You</h2>
+          <div class="cards-grid">
+            <div class="card">
+              <img src="https://picsum.photos/seed/c1/160" alt="Album" />
+              <h4>Daily Mix 1</h4>
+              <p>The Weeknd, Drake, Post Malone and more</p>
+              <button class="card-play">
+                <svg width="20" height="20" viewBox="0 0 16 16" fill="#000"><path d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z"/></svg>
+              </button>
+            </div>
+            <div class="card">
+              <img src="https://picsum.photos/seed/c2/160" alt="Album" />
+              <h4>Daily Mix 2</h4>
+              <p>Kendrick Lamar, J. Cole, Travis Scott and more</p>
+              <button class="card-play">
+                <svg width="20" height="20" viewBox="0 0 16 16" fill="#000"><path d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z"/></svg>
+              </button>
+            </div>
+            <div class="card">
+              <img src="https://picsum.photos/seed/c3/160" alt="Album" />
+              <h4>Daily Mix 3</h4>
+              <p>Ed Sheeran, Sam Smith, Shawn Mendes and more</p>
+              <button class="card-play">
+                <svg width="20" height="20" viewBox="0 0 16 16" fill="#000"><path d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z"/></svg>
+              </button>
+            </div>
+            <div class="card">
+              <img src="https://picsum.photos/seed/c4/160" alt="Album" />
+              <h4>Discover Weekly</h4>
+              <p>Your weekly mixtape of fresh music</p>
+              <button class="card-play">
+                <svg width="20" height="20" viewBox="0 0 16 16" fill="#000"><path d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z"/></svg>
+              </button>
+            </div>
+            <div class="card">
+              <img src="https://picsum.photos/seed/c5/160" alt="Album" />
+              <h4>Release Radar</h4>
+              <p>Catch all the latest music from artists you follow</p>
+              <button class="card-play">
+                <svg width="20" height="20" viewBox="0 0 16 16" fill="#000"><path d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- ── PLAYER BAR ── -->
+    <div class="player">
+      <!-- Now Playing -->
+      <div class="now-playing">
+        <img id="player-img" src="https://picsum.photos/seed/np/56" alt="Now Playing" />
+        <div class="now-playing-info">
+          <span id="player-title">Blinding Lights</span>
+          <small id="player-artist">The Weeknd</small>
+        </div>
+        <button class="like-btn" id="like-btn" title="Save to liked songs">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M1.69 2A4.582 4.582 0 0 1 8 2.023 4.583 4.583 0 0 1 11.88.817h.002a4.618 4.618 0 0 1 3.782 3.65 4.497 4.497 0 0 1-1.308 4.109l-5.91 5.911a.635.635 0 0 1-.899 0L1.638 8.577c-1.275-1.274-1.495-3.369-.288-4.87L1.69 2z"/></svg>
+        </button>
+      </div>
+
+      <!-- Controls -->
+      <div class="player-controls">
+        <div class="control-buttons">
+          <button class="ctrl-btn" id="shuffle-btn" title="Shuffle">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M13.151.922a.75.75 0 1 0-1.06 1.06L13.109 3H11.16a3.75 3.75 0 0 0-2.873 1.34l-6.173 7.356A2.25 2.25 0 0 1 .39 12.5H0V14h.391a3.75 3.75 0 0 0 2.873-1.34l6.173-7.356A2.25 2.25 0 0 1 11.16 4.5h1.949l-1.018 1.018a.75.75 0 0 0 1.06 1.06L15.98 3.75 13.15.922zM.39 3.5H0V2h.391c1.109 0 2.16.49 2.873 1.34L4.89 5.001l-.85 1.013L2.763 4.5A2.25 2.25 0 0 0 .39 3.5z"/><path d="m7.5 10.723.857-1.021.74.88A2.25 2.25 0 0 0 11.16 11.5h1.949l-1.018-1.018a.75.75 0 1 1 1.06-1.06l2.829 2.828-2.829 2.828a.75.75 0 1 1-1.06-1.06L13.109 13H11.16a3.75 3.75 0 0 1-2.873-1.34l-.787-.937z"/></svg>
+          </button>
+          <button class="ctrl-btn" title="Previous">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3.3 1a.7.7 0 0 1 .7.7v5.15l9.95-5.744a.7.7 0 0 1 1.05.606v12.575a.7.7 0 0 1-1.05.607L4 9.149V14.3a.7.7 0 0 1-.7.7H1.7a.7.7 0 0 1-.7-.7V1.7a.7.7 0 0 1 .7-.7h1.6z"/></svg>
+          </button>
+          <button class="play-btn" id="play-btn" title="Play">
+            <svg id="play-icon" width="16" height="16" viewBox="0 0 16 16" fill="#000"><path d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z"/></svg>
+            <svg id="pause-icon" width="16" height="16" viewBox="0 0 16 16" fill="#000" style="display:none"><path d="M2.7 1a.7.7 0 0 0-.7.7v12.6a.7.7 0 0 0 .7.7h2.6a.7.7 0 0 0 .7-.7V1.7a.7.7 0 0 0-.7-.7H2.7zm8 0a.7.7 0 0 0-.7.7v12.6a.7.7 0 0 0 .7.7h2.6a.7.7 0 0 0 .7-.7V1.7a.7.7 0 0 0-.7-.7h-2.6z"/></svg>
+          </button>
+          <button class="ctrl-btn" title="Next">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M12.7 1a.7.7 0 0 0-.7.7v5.15L2.05 1.107A.7.7 0 0 0 1 1.713v12.575a.7.7 0 0 0 1.05.607L12 9.149V14.3a.7.7 0 0 0 .7.7h1.6a.7.7 0 0 0 .7-.7V1.7a.7.7 0 0 0-.7-.7h-1.6z"/></svg>
+          </button>
+          <button class="ctrl-btn" id="repeat-btn" title="Repeat">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M0 4.75A3.75 3.75 0 0 1 3.75 1h8.5A3.75 3.75 0 0 1 16 4.75v5a3.75 3.75 0 0 1-3.75 3.75H9.81l1.018 1.018a.75.75 0 1 1-1.06 1.06L7.939 13.75l1.829-1.829a.75.75 0 1 1 1.06 1.06L9.811 14H12.25A2.25 2.25 0 0 0 14.5 9.75v-5A2.25 2.25 0 0 0 12.25 2.5h-8.5A2.25 2.25 0 0 0 1.5 4.75v5A2.25 2.25 0 0 0 3.75 11.5H5v1.5H3.75A3.75 3.75 0 0 1 0 9.75v-5z"/></svg>
+          </button>
+        </div>
+        <div class="progress-bar-container">
+          <span id="current-time">0:00</span>
+          <div class="progress-bar" id="progress-bar">
+            <div class="progress-fill" id="progress-fill" style="width: 30%">
+              <div class="progress-thumb"></div>
+            </div>
+          </div>
+          <span id="total-time">3:24</span>
+        </div>
+      </div>
+
+      <!-- Volume -->
+      <div class="player-right">
+        <button title="Queue">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M15 15H1v-1.5h14V15zm0-4.5H1V9h14v1.5zm-14-7A2.5 2.5 0 0 1 3.5 1h9a2.5 2.5 0 0 1 0 5h-9A2.5 2.5 0 0 1 1 3.5z"/></svg>
+        </button>
+        <button title="Volume" id="volume-btn">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M9.741.85a.75.75 0 0 1 .375.65v13a.75.75 0 0 1-1.125.65l-6.925-4a3.642 3.642 0 0 1-1.33-4.967 3.639 3.639 0 0 1 1.33-1.332l6.925-4a.75.75 0 0 1 .75 0zm-6.924 5.3a2.139 2.139 0 0 0 0 3.7l5.8 3.35V2.8l-5.8 3.35zm8.683 4.29V5.56a2.75 2.75 0 0 1 0 4.88z"/></svg>
+        </button>
+        <div class="volume-bar" id="volume-bar">
+          <div class="volume-fill" id="volume-fill" style="width: 70%"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
